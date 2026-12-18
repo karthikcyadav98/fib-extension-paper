@@ -4,7 +4,7 @@
   "realised_pnl": -20.02326112866326,
   "risk_pct": 0.01,
   "started_at": 1785751433522,
-  "last_update": 1797576451556,
+  "last_update": 1797600403939,
   "positions": [
     {
       "id": "EURJPY-1788767999999",
@@ -7459,6 +7459,11 @@
       "ts": 1797576451556,
       "equity": 979.9767388713369,
       "equity_mtm": 982.9088675576836
+    },
+    {
+      "ts": 1797600403939,
+      "equity": 979.9767388713369,
+      "equity_mtm": 982.9088675576836
     }
   ],
   "last_bar": {
@@ -7481,22 +7486,22 @@
   },
   "signals": [],
   "errors": [
-    "EURUSD: handshake failed: HTTP/1.1 520 <none>",
-    "USDJPY: handshake failed: HTTP/1.1 520 <none>",
-    "GBPUSD: handshake failed: HTTP/1.1 520 <none>",
-    "AUDUSD: handshake failed: HTTP/1.1 520 <none>",
-    "USDCHF: handshake failed: HTTP/1.1 520 <none>",
-    "USDCAD: handshake failed: HTTP/1.1 520 <none>",
-    "NZDUSD: handshake failed: HTTP/1.1 520 <none>",
-    "EURGBP: handshake failed: HTTP/1.1 520 <none>",
-    "EURJPY: handshake failed: HTTP/1.1 520 <none>",
-    "EURCHF: handshake failed: HTTP/1.1 520 <none>",
-    "AUDJPY: handshake failed: HTTP/1.1 520 <none>",
-    "CADJPY: handshake failed: HTTP/1.1 520 <none>",
-    "EURAUD: handshake failed: HTTP/1.1 520 <none>",
-    "GBPJPY: handshake failed: HTTP/1.1 520 <none>",
-    "CHFJPY: handshake failed: HTTP/1.1 520 <none>",
-    "GBPAUD: handshake failed: HTTP/1.1 520 <none>"
+    "EURUSD: handshake failed: HTTP/1.1 530 <none>",
+    "USDJPY: handshake failed: HTTP/1.1 530 <none>",
+    "GBPUSD: handshake failed: HTTP/1.1 530 <none>",
+    "AUDUSD: handshake failed: HTTP/1.1 530 <none>",
+    "USDCHF: handshake failed: HTTP/1.1 530 <none>",
+    "USDCAD: handshake failed: HTTP/1.1 530 <none>",
+    "NZDUSD: handshake failed: HTTP/1.1 530 <none>",
+    "EURGBP: handshake failed: HTTP/1.1 530 <none>",
+    "EURJPY: handshake failed: HTTP/1.1 530 <none>",
+    "EURCHF: handshake failed: HTTP/1.1 530 <none>",
+    "AUDJPY: handshake failed: HTTP/1.1 530 <none>",
+    "CADJPY: handshake failed: HTTP/1.1 530 <none>",
+    "EURAUD: handshake failed: HTTP/1.1 530 <none>",
+    "GBPJPY: handshake failed: HTTP/1.1 530 <none>",
+    "CHFJPY: handshake failed: HTTP/1.1 530 <none>",
+    "GBPAUD: handshake failed: HTTP/1.1 530 <none>"
   ],
   "unrealised_pnl": 2.9321286863466427,
   "equity_mtm": 982.9088675576836,
